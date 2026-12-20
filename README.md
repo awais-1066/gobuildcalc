@@ -57,7 +57,7 @@ GoBuildCalc Pro turns quick calculations into professional client work:
 - **Price book** — save your own material and labor prices so every estimate uses your rates
 - **Shareable estimate links** — send clients a link they can open anywhere
 
-Pro is **$5/month** or **$29/year**. [See GoBuildCalc Pro →](https://gobuildcalc.com/#pricing)
+Pro is **$9/month** or **$79/year**. [See GoBuildCalc Pro →](https://gobuildcalc.com/#pricing)
 
 ## 🛠️ Also by the same maker: WebToolsHub
 
